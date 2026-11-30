@@ -1,1 +1,35 @@
 git notes
+
+1. Add the file to the staging area from working directory
+```
+git add <filename >
+```
+
+2. commit file to the local repository
+```
+git commit -m "message"
+```
+
+3. push the changes to the remote repository (github-cloud)
+```
+git push origin main
+```
+
+4. To check the difference between working directory original file and change we made
+
+```
+git diff <filename>
+```
+
+5. To check the difference between working directory to staged files
+```
+git diff --staged
+```
+
+6. To check the difference between the working directory to commited file 
+
+```
+git diff HEAD
+```
+
+
