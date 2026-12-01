@@ -31,5 +31,9 @@ git diff --staged
 ```
 git diff HEAD
 ```
-
+7. For logs
+```
+git log 
+git log --oneline
+```
 
