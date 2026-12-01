@@ -36,4 +36,4 @@ git diff HEAD
 git log 
 git log --oneline
 ```
-
+If modify the github file directly in the browser ,it won't reflect in the log, git pull is required to update the working directory(local)
